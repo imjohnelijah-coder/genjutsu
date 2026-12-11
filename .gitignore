@@ -11,3 +11,7 @@ docs/superpowers/
 evals/results/
 .claude/settings.local.json
 *.local.md
+
+# graphify local build files
+graphify-out/cache/
+graphify-out/.graphify_root
